@@ -41,10 +41,15 @@ python prepare_tcga.py
 ## 📁 Project Structure
 TCGA-RNASeq-Tableau/
 ├── data/
-│   └── tcga_ready.csv        # Processed dataset (2MB)
-├── screenshots/               # Dashboard screenshots
-├── prepare_tcga.py            # Preprocessing script
-└── README.md
+│   └── tcga_ready.csv        ✅ processed dataset (2MB)
+├── screenshots/
+│   ├── dashboard.png         ✅ full dashboard
+│   ├── heatmap.png           ✅ expression heatmap
+│   ├── top10_genes.png       ✅ top 10 genes
+│   └── patient_dist.png      ✅ treemap
+├── prepare_tcga.py           ✅ preprocessing script
+├── TCGA_RNASeq.twbx          ✅ Tableau workbook
+└── readme.md                 ✅ project description
 
 ## 💡 Key Insights
 - **COAD** shows the highest average gene expression among all cancer types
