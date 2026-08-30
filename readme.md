@@ -6,12 +6,16 @@ An interactive data visualization dashboard analyzing gene expression patterns a
 [View on Tableau Public](https://public.tableau.com/app/profile/raghul.koundampalayam.balamurugan/viz/TCGARNA-SeqCancerGenomics/TCGADashboard)
 
 ## 📊 Dashboard Overview
-The dashboard consists of 5 interactive visualizations:
+The dashboard consists of interactive visualizations:
 - **Avg Expression by Cancer Type** – Compares average gene expression levels across BRCA, COAD, KIRC, LUAD, and PRAD
 - **Top 10 Genes** – Identifies the highest expressed genes across cancer types
 - **Patient Distribution** – Treemap showing patient count per cancer type
 - **Expression Heatmap** – Gene × Cancer Type matrix showing expression intensity
-- **Expression Distribution** – Strip plot showing expression spread per cancer type
+
+![Dashboard Overview](screenshots/DashBoard_Overview.png)
+![Top 10 Genes](screenshots/TOP_10_GENES.png)
+![Patient Distribution Treemap](screenshots/Patient_Distribution_Treemap.png)
+![Expression Heatmap](screenshots/HeatMap.png)
 
 ## 🧬 Dataset
 - **Source:** [TCGA Gene Expression (RNA-Seq) – Kaggle](https://www.kaggle.com/datasets/crawford/gene-expression-cancer-rna-seq)
@@ -39,17 +43,19 @@ python prepare_tcga.py
 > Download `data.csv` and `labels.csv` from Kaggle and place in `data/` folder first.
 
 ## 📁 Project Structure
+```
 TCGA-RNASeq-Tableau/
 ├── data/
-│   └── tcga_ready.csv        ✅ processed dataset (2MB)
+│   └── tcga_ready.csv                  # Processed dataset (2MB)
 ├── screenshots/
-│   ├── dashboard.png         ✅ full dashboard
-│   ├── heatmap.png           ✅ expression heatmap
-│   ├── top10_genes.png       ✅ top 10 genes
-│   └── patient_dist.png      ✅ treemap
-├── prepare_tcga.py           ✅ preprocessing script
-├── TCGA_RNASeq.twbx          ✅ Tableau workbook
-└── readme.md                 ✅ project description
+│   ├── DashBoard_Overview.png          # Full dashboard
+│   ├── HeatMap.png                     # Expression heatmap
+│   ├── TOP_10_GENES.png                # Top 10 genes
+│   └── Patient_Distribution_Treemap.png # Treemap
+├── prepare_tcga.py                     # Preprocessing script
+├── TCGA_RNA-Seq.twbx                   # Tableau packaged workbook
+└── readme.md                           # Project description
+```
 
 ## 💡 Key Insights
 - **COAD** shows the highest average gene expression among all cancer types
@@ -60,4 +66,4 @@ TCGA-RNASeq-Tableau/
 ## 👤 Author
 Raghul Koundampalayam Balamurugan  
 MS Computer Science, University of Alabama at Birmingham  
-[LinkedIn](https://linkedin.com/in/your-linkedin) | [Tableau Public](https://public.tableau.com/app/profile/raghul.koundampalayam.balamurugan)
+[Tableau Public](https://public.tableau.com/app/profile/raghul.koundampalayam.balamurugan)
